@@ -22,12 +22,14 @@ A practical, project-based guide to machine learning — from fundamentals to re
 
 ## Getting Started
 
+```bash
 git clone https://github.com/sarinanemati/machine-learning-is-easy.git
 cd machine-learning-is-easy
 python -m venv ml-env
 source ml-env/bin/activate
 pip install -r requirements.txt
 jupyter notebook
+```
 
 ## Contributing & License
 
